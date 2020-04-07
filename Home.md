@@ -1,6 +1,9 @@
 Welcome to the qatools wiki!
 
 * Hue : DB SQL query (Free) 
+* AirDroid : To access your device remotely (Free)
+* Zenmap : To detect security web defects (Free) 
+* BrowserStack : To test on virtual device (Paid)
 * Pulse : Db data dashboard (Free) 
 * Chuk : https://github.com/jgilfelt/chuck (Free)
 * Sourcetree : To push and pull code using GUI (Free)
