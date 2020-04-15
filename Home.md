@@ -21,3 +21,4 @@ Welcome to the qatools wiki!
 * Crashlytics : To detect crash on production (Paid)
 * Xmind : product wireframe and flow diagram (Free)
 * Arachni web security : security defects (Free) 
+* LightHouse : To detect performance, UI, coding standards, security issue's in website (Free) 
