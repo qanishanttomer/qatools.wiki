@@ -1,6 +1,7 @@
 Welcome to the qatools wiki!
 
 * Hue : DB SQL query (Free) 
+* Postman : API testing (Free)
 * AirDroid : To access your device remotely (Free)
 * Zenmap : To detect security web defects (Free) 
 * BrowserStack : To test on virtual device (Paid)
