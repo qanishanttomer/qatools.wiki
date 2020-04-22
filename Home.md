@@ -22,4 +22,6 @@ Welcome to the qatools wiki!
 * Crashlytics : To detect crash on production (Paid)
 * Xmind : product wireframe and flow diagram (Free)
 * Arachni web security : security defects (Free) 
+* Yellowlab : Automated web performance report https://yellowlab.tools/ (Free)
+* Appetize : To test on virtual device https://appetize.io/ (Free)
 * LightHouse : To detect performance, UI, coding standards, security issue's in website (Free) 
