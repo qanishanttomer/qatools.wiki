@@ -1,1 +1,1 @@
-[Medium ](https://medium.com/@qanishanttomer/)
+Profile Links : [Medium ](https://medium.com/@qanishanttomer/) [Linkedin ](https://www.linkedin.com/in/qanishanttomer/)
