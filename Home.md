@@ -2,7 +2,9 @@ Welcome to the qatools wiki!
 
 * Hue : DB SQL query (Free) 
 * Postman : API testing (Free)
-* Accessibility Scanner (Free)
+* Achecker : Website accessibility scanner (Free)
+* Axe : Chrome extension scanner | Android app (Free)
+* Accessibility Scanner : Android app scanner (Free)
 * AirDroid : To access your device remotely (Free)
 * Zenmap : To detect security web defects (Free) 
 * BrowserStack : To test on virtual device (Paid)
