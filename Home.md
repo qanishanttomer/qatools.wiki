@@ -1,6 +1,6 @@
 Welcome to the qatools wiki!
 
-# Cross Browser Testing
+### # Cross Browser Testing
 * BrowserStack : To test on virtual device (Paid)
 
 * Hue : DB SQL query (Free) 
