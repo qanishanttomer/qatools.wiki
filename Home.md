@@ -3,6 +3,7 @@ Welcome to the qatools wiki!
 ### Cross Browser Testing
 * BrowserStack : To test on virtual device (Paid)
 * LamdaTest : To test on virtual device (Free)
+* Browsersync : To test on multiple browser (Free)
 
 ### API Testing
 
