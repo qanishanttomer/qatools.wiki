@@ -1,5 +1,8 @@
 Welcome to the qatools wiki!
 
+# Cross Browser Testing
+* BrowserStack : To test on virtual device (Paid)
+
 * Hue : DB SQL query (Free) 
 * Postman : API testing (Free)
 * Achecker : Website accessibility scanner (Free)
