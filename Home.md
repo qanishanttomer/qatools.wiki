@@ -1,16 +1,30 @@
 Welcome to the qatools wiki!
 
-### # Cross Browser Testing
+### Cross Browser Testing
 * BrowserStack : To test on virtual device (Paid)
+* LamdaTest : To test on virtual device (Free)
 
+### API Testing
+
+
+
+
+### Database Testing
 * Hue : DB SQL query (Free) 
-* Postman : API testing (Free)
+
+
+### Mobile App Testing
+
+
+### Accessibility Testing
 * Achecker : Website accessibility scanner (Free)
 * Axe : Chrome extension scanner | Android app (Free)
 * Accessibility Scanner : Android app scanner (Free)
+
+* Postman : API testing (Free)
+
 * AirDroid : To access your device remotely (Free)
 * Zenmap : To detect security web defects (Free) 
-* BrowserStack : To test on virtual device (Paid)
 * Pulse : Db data dashboard (Free) 
 * Chuk : https://github.com/jgilfelt/chuck (Free)
 * Sourcetree : To push and pull code using GUI (Free)
